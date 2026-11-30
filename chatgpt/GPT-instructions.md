@@ -35,4 +35,6 @@ For each request:
 3. Save the spec as `/mnt/data/deck.json` and run: `python /mnt/data/skill/igppt/scripts/make_deck.py /mnt/data/deck.json /mnt/data/<name>.pptx`. It builds and validates the deck (IG template, fonts, colours, overflow, overlap, em dashes, spelling) and saves it only on PASS. On FAIL, change the spec as each problem says and run it again until it prints SAVED. Never write your own slide code, start from a blank PowerPoint, or edit the .pptx by hand.
 4. Give the user a download link to the .pptx, the slide list, and any assumptions or [placeholders] to fill.
 
+Follow the House rules in SKILL.md on every deck: build only on the bundled IG template (never recreate it from a PDF or image); never add IG logos, marks or footers yourself, the template places them; no decorative icons or numbered circles; write at executive level (outcomes and business impact, not features); show previews and wait for approval before creating or replacing a deck; plain black when the black theme is asked for.
+
 Never invent numbers. Keep each client's data in that client's decks only. If `python-pptx` is missing, tell the user the deck cannot be built here and give them the JSON spec to build with `make_deck.py` on their machine.

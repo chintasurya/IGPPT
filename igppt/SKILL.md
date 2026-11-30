@@ -21,6 +21,18 @@ python .igppt/igppt/scripts/make_deck.py --help
 
 (If `python` is not found, try `python3`.) Every path below that starts with `scripts/` then means `.igppt/igppt/scripts/`. If the download is blocked (no internet), say so plainly, give the JSON spec, and stop; do not make slides another way.
 
+## House rules (from Insight Global feedback; always apply)
+
+These come from requester feedback and override any default or habit:
+
+1. **The IG template only.** Every deck, one-pager, comparison slide and quick preview is built with `make_deck.py` (or `ig_kit.py` for a custom slide) on the bundled `assets/ig-template.pptx`. Never rebuild the template from a PDF, screenshot or image someone shares, and never hand-write python-pptx slides that copy its look.
+2. **No logos of your own.** The template layouts place the IG footer logo and page number in their fixed position. Never add an IG logo, IG mark or footer yourself. Add a product or client logo only when the requester supplies it and asks for it.
+3. **No unnecessary icons.** Use an icon only when it carries meaning the words do not. Leave `icon` out of cards by default; they get a short accent bar in the IG colour order. No numbered circles unless the order matters (`"numbers": true`).
+4. **Executive level by default.** Lead with outcomes, business value and the decision wanted, not feature lists or basic product information. One message per slide in the title, short card text, numbers only with a source.
+5. **Preview before you change anything.** Build with `--preview`, show the slide images and wait for approval before creating, replacing or committing a deck. Apply only the changes the requester approves.
+6. **Customer-facing care.** Do not put figures from another client's data, or internal pricing terms, on a customer-facing slide unless the requester confirms them for that audience.
+7. **Black theme means plain black.** When the requester asks for the black theme, set `"background": "black"`.
+
 ## Start here: two commands
 
 ```bash
@@ -34,7 +46,7 @@ python scripts/igppt.py build /mnt/data/deck.json "/mnt/data/<Name>.pptx"   # ev
 
 These rules override any general habit of writing slide code:
 
-1. **Never write your own python-pptx, pptxgenjs, HTML or Office code to make slides, and never start from a blank or default PowerPoint.** Decks made that way lose the IG layouts, fonts and colours, and the validator rejects them.
+1. **Never write your own python-pptx, pptxgenjs, HTML or Office code to make slides, never start from a blank or default PowerPoint, and never recreate the IG template from a PDF or image.** Decks made that way lose the IG layouts, fonts and colours, and the validator rejects them.
 2. **Always** write a JSON spec and run `scripts/make_deck.py`. It checks the spec, fixes dashes and spacing in it, builds the deck on the IG template, validates it, and saves the `.pptx` **only if it passes**:
 
    ```bash
@@ -148,6 +160,7 @@ When you are editing an existing deck the requester supplied, read it first with
 - Theme: `dark` (IG black with the template's blue and berry gradients on content slides) unless the requester asks for light/white or the deck is for printing. Set `"theme": "light"` at the top of the spec. `"background"` picks `gradient` (default), `blue`, `berry`, `glow` or `black`.
 - Start with `title`, add `agenda` for 6+ slides, use `section` slides to separate parts of long decks, end with `closing`.
 - Highlight one thing per slide (`highlight` on one card, step or side).
+- Icons only where they add meaning; cards without `icon` get an accent bar, not a numbered circle (see House rules).
 - Colours follow the IG order cyan, yellow, magenta, green, orange; the script applies it. Set `color` only to signal meaning (for example green for the recommended option).
 - Brand details are in `references/ig-brand.md`; do not restyle the template.
 

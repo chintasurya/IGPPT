@@ -191,7 +191,9 @@ def _():
         os.environ["IGPPT_DATA"] = str(chat2)
         (chat2 / "igppt-lessons-block.txt").write_text("Instructions...\n" + block + "\n", encoding="utf-8")
         code, out = run(SCRIPTS / "learn.py", "start", "--url", (ROOT / "igppt" / "assets" / "lessons.json").as_uri(), cwd=chat2)
-        expect(code == 0 and "Loaded 1 lesson" in out and "Shared lessons downloaded: 0" in out, "start loads the block and syncs", out)
+        shared = len(json.loads((ROOT / "igppt" / "assets" / "lessons.json").read_text(encoding="utf-8"))["lessons"])
+        expect(code == 0 and "Loaded 1 lesson" in out and f"Shared lessons downloaded: {shared}" in out,
+               "start loads the block and syncs", out)
         code, out = run(SCRIPTS / "make_deck.py", path, chat2 / "x.pptx", cwd=chat2)
         expect(code == 1 and "Title Case And" in out, "the lesson blocks the mistake in a new chat", out)
         os.environ["IGPPT_DATA"] = str(chat3)
@@ -344,6 +346,26 @@ def _():
     d.save(TMP / "custom.pptx")
     code, out = run(SCRIPTS / "validate.py", TMP / "custom.pptx")
     expect(code == 1 and "shapes overlap" in out and "#123456" in out, "overlap and colour must fail", out)
+
+
+@test("cards without icons get no decorative numbered circles and one body size")
+def _():
+    cards = [{"title": "One", "text": "Short text."},
+             {"title": "Two", "text": "A much longer piece of text that would normally pick a smaller size than its neighbour."},
+             {"title": "Three", "text": "Short."}]
+    code, out, _p = make(deck({"type": "cards", "title": "Cards Without Icons", "cards": cards}), "noicons")
+    expect(code == 0, "plain cards should pass", out)
+    from pptx import Presentation
+    sl = Presentation(str(TMP / "noicons.pptx")).slides[1]
+    ovals = [sh for sh in sl.shapes if sh.name.startswith("Oval")]
+    sizes = {r.font.size.pt for sh in sl.shapes if sh.has_text_frame for para in sh.text_frame.paragraphs for r in para.runs
+             if r.text in ("Short text.", "Short.") or r.text.startswith("A much longer")}
+    expect(not ovals, f"cards without an icon must not get numbered circles, found {len(ovals)}", out)
+    expect(len(sizes) == 1, f"card bodies on one slide must share one size, got {sorted(sizes)}", out)
+    code, out, _p = make(deck({"type": "cards", "title": "Numbered On Request", "numbers": True, "cards": cards}), "numbered")
+    sl = Presentation(str(TMP / "numbered.pptx")).slides[1]
+    expect(code == 0 and len([sh for sh in sl.shapes if sh.name.startswith("Oval")]) == 3,
+           "numbers: true should still give numbered circles", out)
 
 
 @test("check_deck.py still works as an alias")

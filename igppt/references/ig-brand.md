@@ -15,7 +15,7 @@ Everything here is already applied by `build_deck.py` and `ig_kit.py`, and check
 | Statement or quote | Navy Statement Left |
 | Closing | Closer_1 (thank you), Closer_5 (tagline), Closer_4 (tagline, texture), Closer_6 (IG logo) |
 
-The template draws the section label, title, IG footer logo and page number. Never add another logo or footer.
+The template draws the section label, title, IG footer logo and page number. Never add another logo or footer: no IG logo, IG mark or footer picture of your own (it lands in the wrong place and breaks the brand). Never recreate the template or its backgrounds from a PDF or image; use `assets/ig-template.pptx`.
 
 ## Colours
 
@@ -38,6 +38,6 @@ Trenda IG Text (regular, bold) and Trenda IG Text Light (big numbers). Title abo
 
 ## Icons
 
-Font Awesome Free (CC BY 4.0), drawn in coloured circles. Names:
+Font Awesome Free (CC BY 4.0), drawn in coloured circles. Use one only when it carries meaning the words do not; decorative icons and numbered circles make a deck look less executive. Names:
 
 balance, calendar, chart, check, check-circle, clipboard-check, clock, code, cogs, database, dollar, eye, file, file-import, flag, handshake, headset, lightbulb, lock, microscope, moon, pointer, rocket, route, search, shield, sliders, ticket, tools, user-check, user-plus, user-shield, users, users-cog, warning, workflow

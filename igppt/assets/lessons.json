@@ -1,3 +1,67 @@
 {
- "lessons": []
+ "lessons": [
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Slides hand-built with python-pptx from an extracted template PDF instead of the IG template",
+   "fix": "Write a JSON spec and build it with make_deck.py on assets/ig-template.pptx",
+   "feedback": "everything you create it should come from the IG template theme not your own",
+   "text": "Build every Insight Global deck, one-pager, comparison slide and quick preview with IGPPT make_deck.py on the bundled IG template. Never rebuild the template yourself from a PDF, screenshot or image, and never hand-write python-pptx slides that copy its look.",
+   "id": "L20261130-01"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Own IG footer logo added as a picture, so it sat in the wrong place",
+   "fix": "Leave logos and footers to the template layouts",
+   "feedback": "lower IG logo it not in the theme it is moving... dont include IG logos on your own it should come from the template",
+   "text": "Never add an IG logo, IG mark, footer or page number yourself. The template layout places them in their fixed position. Add a product or client logo only when the requester supplies it and asks for it.",
+   "id": "L20261130-02"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Numbered rings and icons added to every card as decoration",
+   "fix": "Omit icon; do not set numbers",
+   "feedback": "don't create unnecessary icon",
+   "text": "No decorative icons or numbered circles. Use an icon only when it carries meaning the words do not; otherwise leave icon out (cards then get a short accent bar).",
+   "id": "L20261130-03"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Slides listed product features and basic information",
+   "fix": "Lead with the outcome and the business impact for the audience",
+   "feedback": "what ever the deck that you create make it as a executive level... give the points which can attracts customers to buy not basic info",
+   "text": "Write every deck at executive level: outcomes, business value and decisions, not feature lists. One message per slide in the title, short card text, numbers only with a source.",
+   "id": "L20261130-04"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Decks created or updated before the requester approved a preview",
+   "fix": "Build with --preview, share the images, wait for approval",
+   "feedback": "Dont create or update any slide until i approve you can give it for me a preview to review",
+   "text": "Show slide previews first and wait for the requester's approval before creating, replacing or committing a deck. Apply only the changes they approve.",
+   "id": "L20261130-05"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "A client's ticket statistic and a pricing claim placed on a customer-facing slide",
+   "fix": "Leave them out or ask first",
+   "feedback": "remove 4 in 10 and pricing chip",
+   "text": "On customer-facing slides, do not show client-derived figures (for example ticket analysis from another client) or internal pricing terms unless the requester confirms them for that audience.",
+   "id": "L20261130-06"
+  },
+  {
+   "kind": "guidance",
+   "added": "2026-11-30",
+   "mistake": "Gradient background used when the plain black theme was wanted",
+   "fix": "Set background to black in the spec",
+   "feedback": "can you give it in black theme",
+   "text": "When the requester asks for the black theme, set \"background\": \"black\" (plain IG black from the template), not the gradient backgrounds.",
+   "id": "L20261130-07"
+  }
+ ]
 }

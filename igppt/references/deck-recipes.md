@@ -48,10 +48,10 @@ title, agenda, cards (what you will learn), process (step-by-step task), image (
 title, stats (wins), cards (highlights), team (welcomes or recognition), timeline (what is next), statement (the one thing to remember), closing
 
 ## One-pager / executive summary (1 to 3 slides)
-cards or stats with a `note` carrying the ask; no title or closing slide unless requested.
+cards or stats with a `note` carrying the ask; no title or closing slide unless requested. Write for buyers and leaders: each card is an outcome (reduce risk, pass audits, cut effort), with the business impact, not a feature. A product overview can be cards (value pillars), cards (one per team it helps, outcome and impact) and a table (team, what changes, business impact) as the one-page summary. No icons unless they add meaning.
 
 ## Defaults when the request is vague
-- Audience unknown: write for a busy senior reader; numbers first.
+- Audience unknown: write for a busy senior reader (executive level); outcomes and numbers first.
 - Length unknown: 8 slides.
 - No data supplied: use clearly marked placeholders `[XX]` and list them in your reply.
 - No date: use the current month and year.

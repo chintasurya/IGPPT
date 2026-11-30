@@ -69,7 +69,7 @@ ICON_ALIASES = {
 }
 
 
-def resolve_icon(i, name):
+def resolve_icon(i, name, quiet=False):
     """Bundled icon for `name` (exact, alias or plural), or None with a warning."""
     if not name:
         return None
@@ -78,6 +78,8 @@ def resolve_icon(i, name):
     for k in (key, ICON_ALIASES.get(key), key.rstrip("s"), ICON_ALIASES.get(key.rstrip("s"))):
         if k and k in names:
             return k
+    if quiet:
+        return None
     warn(i, f"unknown icon '{name}', used a number instead (icons: {', '.join(names)})")
     return None
 
@@ -168,7 +170,21 @@ def s_cards(deck, s, i):
             need = max(need, 1.55 + (text_height(body, w - 0.5, bsize) if body else 0) + 0.35)
         h = min(avail, max(2.4, need))
     compact = h < 2.6
+    # Cards carry an icon only when the spec names one. Without one they get a short accent bar, not a
+    # decorative numbered circle; "numbers": true (slide or card) brings the numbered circles back.
+    def body_offset(card):  # distance from the card top to its body text, matching the layout below
+        marked = resolve_icon(None, card.get("icon"), quiet=True) or card.get("number", s.get("numbers", False))
+        if card.get("value"):
+            return 1.45
+        if not marked:
+            return 1.02
+        return 0.9 if compact else 1.42
+    # One body size for every card on the slide, so the cards read as a set.
+    sizes = [fit_size(cd["text"], w - 0.5, h - body_offset(cd) - 0.2, 16, 10) for cd in cards
+             if cd.get("text") and not cd.get("bullets")]
+    body_size = min(sizes) if sizes else None
     for k, card in enumerate(cards):
+        numbered = card.get("number", s.get("numbers", False))
         x, y = xs[k % per_row], c.top + (k // per_row) * (h + 0.2)
         col = color_of(card, k)
         c.card(x, y, w, h, border=col if card.get("highlight") else None)
@@ -180,10 +196,16 @@ def s_cards(deck, s, i):
                    color=c.t.accent(col), light=True)
         elif icon:
             c.icon_circle(x + 0.22, y + 0.22, 0.5, col, icon)
-        else:
+        elif numbered:
             c.oval(x + 0.22, y + 0.22, 0.5, fill=col, text=str(k + 1), text_size=16)
+        else:  # no decorative icon: a short accent bar in the card's colour
+            c.rect(x + 0.25, y + 0.3, 0.5, 0.06, fill=col)
         title = card.get("title", "")
-        if compact and not card.get("value"):
+        if not card.get("value") and not icon and not numbered:
+            c.text(x + 0.25, y + 0.52, w - (1.9 if card.get("tag") else 0.5), 0.42, title,
+                   size=fit_size(title, w - (1.9 if card.get("tag") else 0.5), 0.42, 16, 11, bold=True), bold=True)
+            ty = y + 1.02
+        elif compact and not card.get("value"):
             c.text(x + 0.9, y + 0.22, w - (2.4 if card.get("tag") else 1.1), 0.5, title,
                    size=fit_size(title, w - (2.4 if card.get("tag") else 1.1), 0.5, 15, 11, bold=True), bold=True, valign="middle")
             ty = y + 0.9
@@ -196,7 +218,7 @@ def s_cards(deck, s, i):
         if pts:
             c.bullets(x + 0.25, ty, w - 0.5, y + h - ty - 0.2, pts, color=c.t.muted, fit=(16, 10), gap=4)
         elif body:
-            c.text(x + 0.25, ty, w - 0.5, y + h - ty - 0.2, body, fit=(16, 10), color=c.t.muted)
+            c.text(x + 0.25, ty, w - 0.5, y + h - ty - 0.2, body, size=body_size, color=c.t.muted)
 
 
 def s_stats(deck, s, i):

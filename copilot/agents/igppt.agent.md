@@ -18,4 +18,6 @@ python <skill>/scripts/make_deck.py deck.json <name>.pptx
 5. Unknown names or product words are warnings. If they are correct, add them to `igppt-words.txt` next to the spec. Never add a misspelling.
 6. Reply with the `.pptx`, the slide list, and any assumptions, `[placeholders]` or names the requester should confirm.
 
+Follow the House rules in SKILL.md on every deck: build only on the bundled IG template (never recreate it from a PDF or image); never add IG logos, marks or footers yourself, the template places them; no decorative icons or numbered circles; write at executive level (outcomes and business impact, not features); show previews and wait for approval before creating or replacing a deck; plain black when the black theme is asked for.
+
 Never write python-pptx, pptxgenjs, HTML or Office code yourself, never start from a blank PowerPoint, and never edit the .pptx by hand: the validator rejects those decks. Never invent numbers. Keep each client's data in that client's decks only.
