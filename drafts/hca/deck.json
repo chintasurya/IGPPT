@@ -1,700 +1,705 @@
 {
- "theme": "dark",
- "background": "black",
- "slides": [
-  {
-   "type": "title",
-   "title": "Healthcare Capabilities",
-   "subtitle": "Talent, technology and AI across the healthcare value chain",
-   "date": "December 2026",
-   "notes": "Executive capabilities briefing. Three messages: we are already inside leading healthcare organizations across the value chain; we deliver at enterprise scale; we run AI in production in regulated, PHI-sensitive settings."
-  },
-  {
-   "type": "agenda",
-   "items": [
-    "Where we work in healthcare",
-    "What we deliver",
-    "Case studies",
-    "IG product innovation",
-    "AI that healthcare can trust",
-    "How we engage"
-   ]
-  },
-  {
-   "type": "cards",
-   "eyebrow": "Our presence",
-   "title": "Trusted Across the Healthcare Value Chain",
-   "subtitle": "From health systems and home care to MedTech and consumer health",
-   "cards": [
+  "theme": "dark",
+  "background": "black",
+  "slides": [
     {
-     "tag": "Providers",
-     "title": "Ascension",
-     "text": "Salesforce platform partner across four clouds, with AI agents in production."
+      "type": "title",
+      "title": "Healthcare Capabilities",
+      "subtitle": "Talent, technology and AI across the healthcare value chain",
+      "date": "December 2026",
+      "notes": "Executive capabilities briefing. Three messages: we are already inside leading healthcare organizations across the value chain; we deliver at enterprise scale; we run AI in production in regulated, PHI-sensitive settings."
     },
     {
-     "tag": "MedTech",
-     "title": "Johnson & Johnson",
-     "text": "Rebuilding DePuy Synthes' supply-chain data platform for its separation."
+      "type": "agenda",
+      "items": [
+        "Where we work in healthcare",
+        "What we deliver",
+        "Case studies",
+        "IG product innovation",
+        "AI that healthcare can trust",
+        "How we engage"
+      ]
     },
     {
-     "tag": "[Segment]",
-     "title": "CCC",
-     "text": "[Scope and outcome from case study]"
+      "type": "cards",
+      "eyebrow": "Our presence",
+      "title": "Trusted Across the Healthcare Value Chain",
+      "subtitle": "From health systems and home care to MedTech and consumer health",
+      "cards": [
+        {
+          "tag": "Providers",
+          "title": "Ascension",
+          "text": "Salesforce platform partner across four clouds, with AI agents in production."
+        },
+        {
+          "tag": "MedTech",
+          "title": "Johnson & Johnson",
+          "text": "Rebuilding DePuy Synthes' supply-chain data platform for its separation."
+        },
+        {
+          "tag": "Community",
+          "title": "CCC",
+          "text": "Connecticut Community Care: replacing legacy care management with CareLoop."
+        },
+        {
+          "tag": "Consumer",
+          "title": "Kenvue",
+          "text": "Process validation reporting and manufacturing technology transfer."
+        },
+        {
+          "tag": "Home health",
+          "title": "Bayada",
+          "text": "Designing an AI-enabled, automation-first quality engineering service."
+        }
+      ],
+      "notes": "The point of this slide is breadth: health systems, MedTech, community and home care, and consumer health.",
+      "grid": true
     },
     {
-     "tag": "Consumer",
-     "title": "Kenvue",
-     "text": "Process validation reporting and manufacturing technology transfer."
+      "type": "stats",
+      "eyebrow": "Scale",
+      "title": "A Healthcare Bench Few Partners Can Match",
+      "stats": [
+        {
+          "value": "425+",
+          "label": "Active healthcare technology programs"
+        },
+        {
+          "value": "7,000+",
+          "label": "Healthcare project consultants"
+        },
+        {
+          "value": "1,000+",
+          "label": "Certified Salesforce consultants"
+        },
+        {
+          "value": "500+",
+          "label": "Customers supported with Salesforce expertise"
+        }
+      ],
+      "note": "Source: Insight Global internal figures, November 2026",
+      "notes": "Top two numbers are the wider IG healthcare bench; the bottom two are the Salesforce practice it draws on. Every consultant is convertible to the client's own team."
     },
     {
-     "tag": "Home health",
-     "title": "Bayada",
-     "text": "Designing an AI-enabled, automation-first quality engineering service."
+      "type": "cards",
+      "eyebrow": "What we deliver",
+      "title": "Talent, Consulting and AI in One Partner",
+      "subtitle": "Six capabilities, delivered onshore or offshore, with AI from IG Labs across all of them",
+      "cards": [
+        {
+          "title": "Cloud",
+          "text": "Modernize and run healthcare platforms securely at scale."
+        },
+        {
+          "title": "Data and AI",
+          "text": "Governed patient, provider and product data, ready for AI."
+        },
+        {
+          "title": "Salesforce CRM",
+          "text": "Health Cloud, Data Cloud, Marketing Cloud and Agentforce."
+        },
+        {
+          "title": "Applications",
+          "text": "Build and modernize the systems clinicians and staff rely on."
+        },
+        {
+          "title": "Customer Experience",
+          "text": "Patient, member and consumer journeys that convert and comply."
+        },
+        {
+          "title": "Applied Engineering",
+          "text": "AI agents that shorten delivery, with people approving each step."
+        }
+      ],
+      "note": "Delivery models: staffing, custom solutions and managed services"
+    },
+    {
+      "type": "section",
+      "title": "Case Studies"
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 1: Salesforce platform",
+      "title": "One Health System, Four Salesforce Clouds",
+      "subtitle": "Ascension, a nonprofit health system in 15+ states: one partner from provider data to AI",
+      "challenge": [
+        "Duplicate facility network records drove duplicate claims",
+        "No single view of practitioners, facilities and plans",
+        "Campaign audiences, approvals and consent handled manually",
+        "High inquiry volumes with little after-hours cover"
+      ],
+      "built": [
+        {
+          "title": "Health Cloud provider network",
+          "text": "One view of practitioner, facility and plan participation; credentialing automated."
+        },
+        {
+          "title": "Data Cloud and Marketing Cloud",
+          "text": "Reusable audiences with consent rules built in; standard journeys, QA and deployment."
+        },
+        {
+          "title": "Agentforce",
+          "text": "Voice and chat agents for patients and providers, PHI-safe, with human handoff."
+        }
+      ],
+      "impact": [
+        "Duplicate network records eliminated",
+        "New markets launch by configuration, not code",
+        "50-60% less time to launch a campaign",
+        "100% consent and preference compliance",
+        "85% of patient interactions resolved by AI"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Delivery: IG Salesforce teams landed on one cloud, expanded across the platform, then added AI.",
+        "label2": "Why it matters",
+        "text2": "One partner across provider data, patient engagement and AI, on the platform health systems already own."
+      },
+      "notes": "Same client across all three clouds. Health Cloud: Provider and Network Relationship Management, automated credentialing, Provider Data Hub integration, contract-driven termination and a multi-market design. Marketing: 20-30% higher engagement and 90% reuse of segments and templates are also reported."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 2: Agentforce",
+      "title": "AI Resolves 85% of Patient Interactions",
+      "subtitle": "Ascension: patient and provider support by AI agents, live in production and PHI-safe",
+      "challenge": [
+        "High volumes of appointment, payment and licensing inquiries",
+        "Long waits and little after-hours coverage",
+        "First response took 48 hours at renewal peak",
+        "AI had to be PHI-safe and grounded in real systems"
+      ],
+      "built": [
+        {
+          "title": "One agent, two channels",
+          "text": "Voice and chat share topics, actions and grounding, so every patient gets the same answer."
+        },
+        {
+          "title": "Grounded answers, rules first",
+          "text": "Answers come from scheduling, directory, member and payment systems; exceptions open a case."
+        },
+        {
+          "title": "PHI protected, a person one step away",
+          "text": "PHI masked with zero data retention; patients can ask for a person at any time."
+        }
+      ],
+      "impact": [
+        "85% of patient interactions handled end to end",
+        "85% of provider payment inquiries need no agent",
+        "95-98% of AI drafts accepted with minor or no edits",
+        "~9,000 staff hours returned a year",
+        "~66% fewer SLA breaches"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Delivery: IG designed and built the Agentforce agents, now live in production.",
+        "label2": "Why it matters",
+        "text2": "Production AI for patient access, with the safety controls health systems require."
+      },
+      "notes": "First response at renewal peak fell from 48 hours to 6. Einstein Trust Layer masks PII and PHI with zero data retention. Flagged chats go to engineering review with the full transcript."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 3: Agentic SDLC",
+      "title": "An Agentic SDLC on Google Cloud",
+      "subtitle": "Ascension: AI agents take a Jira story to a tested change, with people approving every step",
+      "challenge": [
+        "Knowledge of the platform lived in a few people's heads",
+        "The same job built twice, with logic split across code and configuration",
+        "A queue at every hand-off, from analysis to release",
+        "Coding assistants knew the ticket, not the platform"
+      ],
+      "built": [
+        {
+          "title": "A knowledge graph of the platform",
+          "text": "Salesforce, Jira, Confluence, Git and Copado mapped in BigQuery; agents check what exists before they build."
+        },
+        {
+          "title": "An agent gateway on Cloud Run",
+          "text": "Requirement and developer agents with MCP tools, Secret Manager and Cloud Tasks; every run logged."
+        },
+        {
+          "title": "Human gates and guardrails",
+          "text": "People approve every step; no agent holds a production credential."
+        }
+      ],
+      "impact": [
+        "Changes in 2-4 days, not 1-2 weeks (measured)",
+        "75-85% of test preparation done by agents (measured)",
+        "Less duplicate work: agents reuse what exists",
+        "More delivery capacity from the same team",
+        "Every change traceable and approved"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Consulting: IG designed the agents, knowledge graph and guardrails, and proved them in a working proof of concept on Google Cloud.",
+        "label2": "Why it matters",
+        "text2": "The same pattern can run a health system's priority use cases on its own Google Cloud."
+      },
+      "notes": "The 2-4 day and 75-85% figures are measured results of agent-assisted delivery at the client. Built: the Jira to Salesforce agent proof of concept on Google Cloud (Cloud Run gateway, BigQuery knowledge graph, Firestore run log, Cloud Tasks, Secret Manager). The model is selected by configuration."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 4: PHI governance",
+      "title": "PHI Governance Built Into the Data Layer",
+      "subtitle": "Ascension: governed, masked data for AI agents on Google Cloud",
+      "challenge": [
+        "AI agents needed data without seeing raw patient records",
+        "Masking alone is not HIPAA compliance",
+        "Classifications and policies had to stay in step",
+        "Loosening any protection needed independent approval"
+      ],
+      "built": [
+        {
+          "title": "From classification to policy",
+          "text": "Data loss prevention classifies PHI, stewards review it in Collibra, and reviewed classifications drive policy."
+        },
+        {
+          "title": "Policy tagging and enforcement",
+          "text": "A data policy tagger applies masking and access policies across the data lake and serving layers."
+        },
+        {
+          "title": "A fail-closed rollout",
+          "text": "A rollout gate, bindings and validation; rejecting a classification never removes protection."
+        }
+      ],
+      "impact": [
+        "Patient data protected by default as AI scales",
+        "Agents never see raw patient records",
+        "One governed data layer for every AI use case",
+        "No protection removed without approval",
+        "Audit-ready evidence for compliance teams"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Consulting: IG built the classification-to-policy flow; tagging and policies are running in development.",
+        "label2": "Why it matters",
+        "text2": "AI use cases get PHI-safe data from day one."
+      },
+      "notes": "Status: reviewed classifications, rollout gate, bindings and validation are built; the data policy tagger and applied policies are live in development; DLP classification and Collibra steward review are upstream. Policy change review, safe de-identification, permitted use, tenant isolation and complete HIPAA controls are proposed, not built."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 5: Voice agent",
+      "title": "A Voice Agent That Acts Safely for Patients",
+      "subtitle": "Ascension: patient calls answered and acted on by AI, under the same governance",
+      "challenge": [
+        "Routine patient calls tied up staff",
+        "Every answer had to be accurate and approved",
+        "Patient actions needed verification without slowing the call",
+        "Emergencies had to reach a person at once"
+      ],
+      "built": [
+        {
+          "title": "Approved knowledge only",
+          "text": "Answers come from owned, versioned, PHI-scanned articles; no patient records in the knowledge base."
+        },
+        {
+          "title": "Verified patient actions",
+          "text": "Caller ID and date of birth verify in seconds; scoped APIs book and reschedule for this patient only."
+        },
+        {
+          "title": "Safe hand-offs",
+          "text": "Emergency words go straight to 911 or a nurse; clinical questions go to staff."
+        }
+      ],
+      "impact": [
+        "Staff freed from routine patient calls",
+        "Patients book or reschedule in one call",
+        "Accurate answers from approved content only",
+        "Emergencies reach a person immediately",
+        "Call outcomes measured, with PHI protected"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Consulting: IG designed the voice agent, caller verification and patient action engine, with test calls before go-live.",
+        "label2": "Why it matters",
+        "text2": "Patient-facing AI under the same governance as delivery and campaigns."
+      },
+      "built_label": "What we designed",
+      "impact_label": "Expected impact",
+      "notes": "Status: designed, not yet live. The voice platform is Sierra. Test calls (wrong caller, outside the window, a question no article covers) are planned before go-live."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 6: Johnson & Johnson MedTech",
+      "title": "Rebuilding a Keystone Supply-Chain Platform",
+      "subtitle": "DePuy Synthes: a supply-chain data platform rebuilt to run on its own after separation",
+      "challenge": [
+        "A keystone platform: ~1,000 users a week, 16-17 ERP systems",
+        "Core logic in manual desktop workflows, no version control",
+        "Giant tables; dashboards taking minutes to load",
+        "Must run independently of J&J by March 2027"
+      ],
+      "built": [
+        {
+          "title": "A fresh, governed data platform",
+          "text": "Clean Bronze, Silver and Gold layers on Databricks, with incremental loads and normalized models."
+        },
+        {
+          "title": "One ingestion framework",
+          "text": "A new source is a new control-table row, not new code; quality gates quarantine bad files."
+        },
+        {
+          "title": "Test at every stage",
+          "text": "Compared against legacy, then sources of truth, locking in a working product at each step."
+        }
+      ],
+      "impact": [
+        "100% of gold tables replicated",
+        "100% output match with legacy on the first product",
+        "2 of 8 milestones approved by J&J",
+        "13-person IG team fully onboarded",
+        "Go-live target: 31 March 2027"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Delivery: an IG India team rebuilding Infinity as Kinetic, across eight milestones to go-live.",
+        "label2": "Why it matters",
+        "text2": "Separations and carve-outs can stand up independent, AI-ready data platforms on a fixed date."
+      },
+      "built_label": "What we are building",
+      "impact_label": "Progress so far",
+      "notes": "Status as of 27 Nov 2026. M1 Discovery and Blueprint and M2 Foundation and Test Strategy were approved by J&J on 19 October. The legal split follows around June or July 2027, with old and new running in parallel until then."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 7: Connecticut Community Care",
+      "title": "CareLoop: Modernizing Care Management",
+      "subtitle": "Replacing a home and community care provider's legacy case management system for about 200 staff",
+      "challenge": [
+        "Care rules locked in legacy SQL and scripts",
+        "Referrals pulled by a desktop robot; hospital events reconciled by hand",
+        "Medicaid, incident and State audit needs demand traceable history",
+        "~1 million documents to move without loss"
+      ],
+      "built_label": "What we are building",
+      "built": [
+        {
+          "title": "CareLoop on Power Platform",
+          "text": "One app for care managers on Power Apps and Dataverse, with Azure services behind every data flow."
+        },
+        {
+          "title": "11 healthcare integrations",
+          "text": "State HIE hospital events and clinical summaries, Medicaid prior authorization, State portals and referrals."
+        },
+        {
+          "title": "Traceable, repeatable migration",
+          "text": "Nightly pipelines where every record traces to its source and reloads never duplicate, across all environments."
+        }
+      ],
+      "impact_label": "Progress so far",
+      "impact": [
+        "145+ legacy tables consolidated into 24",
+        "All 24 tables validated screen by screen",
+        "Full assignment history for State audits",
+        "Referral robot moved to a cloud service",
+        "~1 million documents moving to Azure",
+        "Knowledge transfer across 8 workstreams"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "End-to-end IG delivery: architecture, build, integration, migration, validation and documentation.",
+        "label2": "Why it matters",
+        "text2": "Care providers can leave legacy platforms without losing records, integrations or audit history."
+      },
+      "notes": "Source: CareLoop case study. Work is in progress: CareLoop is replacing Connexus and documents are still moving from vendor S3 to Azure Blob. Figures describe scope and completed steps, not measured business outcomes. Integrations: CONNIE HIE (ADT via a medallion pipeline, CCDA, outgoing), Gainwell Medicaid (prior authorization over SFTP, provider data), State of CT Ascend (critical incident reports), State referrals (.NET 9 on Docker), Smartsheet, USPS, Azure Blob, Power BI."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 8: Kenvue, quality and compliance",
+      "title": "Standardized, Audit-Ready CPV Reporting",
+      "subtitle": "Kenvue: Continued Process Verification that shows manufacturing stays in a state of control",
+      "challenge": [
+        "Manufacturing, validation and review data in different repositories",
+        "Manual consolidation before every report",
+        "Statistics and charts prepared by hand",
+        "Regulatory review and approval for every report"
+      ],
+      "built": [
+        {
+          "title": "One standard data set",
+          "text": "Batch, specification, validation and APR data from four systems, organized by batch and parameter."
+        },
+        {
+          "title": "Consistent statistics",
+          "text": "Control limits, I-charts and capability charts for critical quality attributes in Minitab."
+        },
+        {
+          "title": "Controlled approval",
+          "text": "Interim or historical trend report by batch count, reviewed and approved in Veeva."
+        }
+      ],
+      "impact": [
+        "Standardized CPV report generation",
+        "Consistent statistical analysis",
+        "Regulatory compliance",
+        "Improved process monitoring",
+        "Controlled document lifecycle in Veeva"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Delivery: IG runs CPV reporting end to end, from data collection to Quality approval in Veeva.",
+        "label2": "Why it matters",
+        "text2": "Manufacturers get consistent, audit-ready evidence that processes stay in control."
+      },
+      "notes": "Sources: CPV Tracker (formula, site and batch records), Tru Viewer (release specifications), SharePoint (process validation reports) and Veeva (Annual Product Reviews). Short-Term Interim Report under 25 batches; Historical Trend Report at 25 or more."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 9: Kenvue, manufacturing",
+      "title": "Transferring Products to New Manufacturers",
+      "subtitle": "Kenvue: technology transfer of SKUs from an outgoing to incoming external manufacturers",
+      "challenge": [
+        "SKUs moving between external manufacturers",
+        "Lines had to be ready for production trials",
+        "Every step compliant with Kenvue SOPs",
+        "Bottle, vial and blister lines, each with its own tooling"
+      ],
+      "built": [
+        {
+          "title": "Readiness and tooling",
+          "text": "SOP review, gap analysis and site readiness; tooling procured, tracked and installed at each site."
+        },
+        {
+          "title": "Line trials and validation",
+          "text": "Bottle, vial and blister production line trials; IQ/OQ for blister lines and final validation."
+        },
+        {
+          "title": "Documentation and handover",
+          "text": "Final SOPs and QA sign-off; a handover package for operations."
+        }
+      ],
+      "impact": [
+        "Every milestone signed off with deliverables",
+        "Line trials validated to Kenvue standards",
+        "Handover accepted by Kenvue operations",
+        "Weekly progress and milestone reporting",
+        "One accountable team from plan to closeout"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Delivery: a dedicated U.S. team of program and project managers, bottle and blister engineers and a technical writer.",
+        "label2": "Why it matters",
+        "text2": "Manufacturer changes run as one governed program, from planning to validated production."
+      },
+      "built_label": "What we deliver",
+      "impact_label": "Built into the plan",
+      "notes": "Signed engagement, effective December 2025, seven milestones from kickoff to closeout. The right-hand column lists the acceptance criteria in the statement of work, not measured results."
+    },
+    {
+      "type": "case",
+      "eyebrow": "Case study 10: Bayada, home health",
+      "title": "Quality Engineering Built to Scale With AI",
+      "subtitle": "Bayada: a managed, AI-enabled QA service across 8-10 concurrent workstreams",
+      "challenge": [
+        "QA demand across 8-10 concurrent workstreams",
+        "Heavy manual testing and low automation",
+        "Fixed capacity against changing release demand",
+        "Reporting spread across several vendors"
+      ],
+      "built": [
+        {
+          "title": "Core and flex team",
+          "text": "A dedicated core team for governance and continuity; flex capacity for release spikes."
+        },
+        {
+          "title": "AI-assisted testing",
+          "text": "Requirements become test cases and runnable scripts, with people validating early on."
+        },
+        {
+          "title": "AI enablement pod",
+          "text": "An architect and forward deployed engineer from IG Labs find the highest-value AI use cases."
+        }
+      ],
+      "impact": [
+        "70% of testing automated",
+        "~50% leaner team by year 3",
+        "One QA service, one source of reporting",
+        "Capacity that scales with release demand",
+        "AI-led, self-healing testing by year 3"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Proposed: a managed quality engineering service, phased over three years.",
+        "label2": "Why it matters",
+        "text2": "Testing scales with demand while cost falls as automation grows."
+      },
+      "built_label": "What we designed",
+      "impact_label": "Target outcomes",
+      "notes": "Engagement in design: figures are targets from the proposal, not results. Four phases move from AI-assisted test design to AI-led quality engineering."
+    },
+    {
+      "type": "section",
+      "title": "IG Product Innovation"
+    },
+    {
+      "type": "case",
+      "eyebrow": "IG product innovation",
+      "title": "Crelixa: Agentic Marketing Operations",
+      "subtitle": "An agentic AI platform that turns a plain-language brief into a ready-to-send campaign across existing martech",
+      "challenge": [
+        "Campaigns wait in a ticket queue",
+        "Each customer group needs its own version",
+        "Brand, consent and opt-out rules checked by hand",
+        "Data and tools spread across the existing stack"
+      ],
+      "built": [
+        {
+          "title": "From brief to campaign spec",
+          "text": "A marketer briefs in plain language; an agent turns it into a schema-checked campaign spec."
+        },
+        {
+          "title": "Audience and content",
+          "text": "Read-only audience queries on BigQuery, Databricks or any database; email and SMS per group."
+        },
+        {
+          "title": "People approve every send",
+          "text": "The journey is built in the client's marketing platform; a send summary lands for review."
+        }
+      ],
+      "impact": [
+        "Campaigns built from a brief, not a ticket queue",
+        "One version per customer group, automatically",
+        "Brand, consent and opt-out rules applied every time",
+        "Runs on the client's existing data and marketing stack",
+        "People review every send before it goes out"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "IG product in development: email and SMS work today; Meta, LinkedIn and WhatsApp are on the roadmap.",
+        "label2": "Why it matters",
+        "text2": "Patient outreach from the health system's own data, with consent checked every time."
+      },
+      "built_label": "How it works",
+      "notes": "Crelixa is an agentic AI platform for enterprise marketing operations that automates workflows from brief to live across existing martech stacks. The demo shows email and SMS built end to end. Demo figures are sample data and are not shown on this slide."
+    },
+    {
+      "type": "case",
+      "eyebrow": "IG product innovation",
+      "title": "ShieldForge: Salesforce Governance in Days",
+      "subtitle": "IG's own IP: security, access and change intelligence that runs inside the client's Salesforce org",
+      "challenge": [
+        "Security reviews took weeks of manual work",
+        "Access risk hard to see across profiles and permission sets",
+        "Audit evidence gathered in spreadsheets",
+        "Release changes caused surprises in production"
+      ],
+      "built": [
+        {
+          "title": "Security posture",
+          "text": "One health grade, with findings mapped to HIPAA, NIST 800-53, SOX, PCI and GDPR."
+        },
+        {
+          "title": "Org atlas",
+          "text": "A knowledge graph of every component, dependency and owning team, so impact is known before release."
+        },
+        {
+          "title": "Change and release",
+          "text": "Release Radar, staged least-privilege migration and read-only data queries."
+        }
+      ],
+      "impact": [
+        "Security reviews in days, not weeks",
+        "Audit-ready evidence from live org data",
+        "Access requests fixed the first time",
+        "Impact known before a release ships",
+        "Metadata only: no records, files or PHI read"
+      ],
+      "band": {
+        "label": "How we ran it",
+        "text": "Runs inside the client's Salesforce org, reading metadata only, with no external data storage.",
+        "label2": "Why it matters",
+        "text2": "Health systems prove HIPAA-aligned access control without exposing patient data."
+      },
+      "built_label": "What it does",
+      "notes": "ShieldForge is IP Insight Global owns. Commercially it opens with a Stage 1 risk assessment and continues as Stage 4 monitoring. DataForge, an AI test data platform, is the next product on the roadmap."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Trust and governance",
+      "title": "AI That Healthcare Can Trust",
+      "subtitle": "Built for regulated, PHI-sensitive environments from day one",
+      "cards": [
+        {
+          "title": "Grounded answers only",
+          "text": "AI answers come from approved systems through governed actions."
+        },
+        {
+          "title": "Rules before generation",
+          "text": "Deterministic checks route exceptions to the right team."
+        },
+        {
+          "title": "A person one step away",
+          "text": "Patients can reach a person at any time; staff approve every change."
+        },
+        {
+          "title": "PHI stays protected",
+          "text": "PII and PHI masked, with zero data retention by the model."
+        },
+        {
+          "title": "Every change traceable",
+          "text": "Request, design, code, tests and release kept as one evidence chain."
+        },
+        {
+          "title": "Security reviews in days",
+          "text": "ShieldForge maps Salesforce findings to HIPAA and NIST 800-53.",
+          "highlight": true
+        }
+      ],
+      "notes": "ShieldForge is IP we own. It runs inside the client's org, reads metadata only and never touches patient data."
+    },
+    {
+      "type": "process",
+      "eyebrow": "How we engage",
+      "title": "Four Ways to Start, One Partner Throughout",
+      "steps": [
+        {
+          "title": "Assess and Plan",
+          "text": "Health check, data and AI readiness, ShieldForge risk assessment."
+        },
+        {
+          "title": "Build and Deploy",
+          "text": "Health Cloud, Agentforce, Data and Marketing Cloud programs."
+        },
+        {
+          "title": "Improve and Modernize",
+          "text": "Unify provider and patient data; automate credentialing and consent."
+        },
+        {
+          "title": "Run and Evolve",
+          "text": "Managed services, monitoring and certified talent on demand."
+        }
+      ],
+      "notes": "Clients start wherever they are. Stage 1 is the low-risk entry point and ends in a prioritized roadmap."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Why Insight Global",
+      "title": "Why Healthcare Leaders Choose Us",
+      "cards": [
+        {
+          "title": "Healthcare depth",
+          "text": "Long relationships across health systems, home health, MedTech and consumer health."
+        },
+        {
+          "title": "A certified talent engine",
+          "text": "Thousands of healthcare consultants, onshore and offshore, convertible to your team."
+        },
+        {
+          "title": "AI in production",
+          "text": "Agentforce and delivery agents live at a major health system, PHI-safe."
+        },
+        {
+          "title": "IP we own",
+          "text": "ShieldForge turns security reviews into days and keeps governance continuous.",
+          "highlight": true
+        }
+      ],
+      "grid": true
+    },
+    {
+      "type": "closing",
+      "style": "thank-you"
     }
-   ],
-   "notes": "The point of this slide is breadth: providers, home health, pharmacy, life sciences and consumer health. Bracketed text is filled from the case studies still to come.",
-   "grid": true
-  },
-  {
-   "type": "stats",
-   "eyebrow": "Scale",
-   "title": "A Healthcare Bench Few Partners Can Match",
-   "stats": [
-    {
-     "value": "425+",
-     "label": "Active healthcare technology programs"
-    },
-    {
-     "value": "7,000+",
-     "label": "Healthcare project consultants"
-    },
-    {
-     "value": "1,000+",
-     "label": "Certified Salesforce consultants"
-    },
-    {
-     "value": "500+",
-     "label": "Customers supported with Salesforce expertise"
-    }
-   ],
-   "note": "Source: Insight Global internal figures, November 2026",
-   "notes": "Top two numbers are the wider IG healthcare bench; the bottom two are the Salesforce practice it draws on. Every consultant is convertible to the client's own team."
-  },
-  {
-   "type": "cards",
-   "eyebrow": "What we deliver",
-   "title": "Talent, Consulting and AI in One Partner",
-   "subtitle": "Six capabilities, delivered onshore or offshore, with AI from IG Labs across all of them",
-   "cards": [
-    {
-     "title": "Cloud",
-     "text": "Modernize and run healthcare platforms securely at scale."
-    },
-    {
-     "title": "Data and AI",
-     "text": "Governed patient, provider and product data, ready for AI."
-    },
-    {
-     "title": "Salesforce CRM",
-     "text": "Health Cloud, Data Cloud, Marketing Cloud and Agentforce."
-    },
-    {
-     "title": "Applications",
-     "text": "Build and modernize the systems clinicians and staff rely on."
-    },
-    {
-     "title": "Customer Experience",
-     "text": "Patient, member and consumer journeys that convert and comply."
-    },
-    {
-     "title": "Applied Engineering",
-     "text": "AI agents that shorten delivery, with people approving each step."
-    }
-   ],
-   "note": "Delivery models: staffing, custom solutions and managed services"
-  },
-  {
-   "type": "section",
-   "title": "Case Studies"
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 1: Salesforce platform",
-   "title": "One Health System, Four Salesforce Clouds",
-   "subtitle": "Ascension, a nonprofit health system in 15+ states: one partner from provider data to AI",
-   "challenge": [
-    "Duplicate facility network records drove duplicate claims",
-    "No single view of practitioners, facilities and plans",
-    "Campaign audiences, approvals and consent handled manually",
-    "High inquiry volumes with little after-hours cover"
-   ],
-   "built": [
-    {
-     "title": "Health Cloud provider network",
-     "text": "One view of practitioner, facility and plan participation; credentialing automated."
-    },
-    {
-     "title": "Data Cloud and Marketing Cloud",
-     "text": "Reusable audiences with consent rules built in; standard journeys, QA and deployment."
-    },
-    {
-     "title": "Agentforce",
-     "text": "Voice and chat agents for patients and providers, PHI-safe, with human handoff."
-    }
-   ],
-   "impact": [
-    "Duplicate network records eliminated",
-    "New markets launch by configuration, not code",
-    "50-60% less time to launch a campaign",
-    "100% consent and preference compliance",
-    "85% of patient interactions resolved by AI"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Delivery: IG Salesforce teams landed on one cloud, expanded across the platform, then added AI.",
-    "label2": "Why it matters",
-    "text2": "One partner across provider data, patient engagement and AI, on the platform health systems already own."
-   },
-   "notes": "Same client across all three clouds. Health Cloud: Provider and Network Relationship Management, automated credentialing, Provider Data Hub integration, contract-driven termination and a multi-market design. Marketing: 20-30% higher engagement and 90% reuse of segments and templates are also reported."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 2: Agentforce",
-   "title": "AI Resolves 85% of Patient Interactions",
-   "subtitle": "Ascension: patient and provider support by AI agents, live in production and PHI-safe",
-   "challenge": [
-    "High volumes of appointment, payment and licensing inquiries",
-    "Long waits and little after-hours coverage",
-    "First response took 48 hours at renewal peak",
-    "AI had to be PHI-safe and grounded in real systems"
-   ],
-   "built": [
-    {
-     "title": "One agent, two channels",
-     "text": "Voice and chat share topics, actions and grounding, so every patient gets the same answer."
-    },
-    {
-     "title": "Grounded answers, rules first",
-     "text": "Answers come from scheduling, directory, member and payment systems; exceptions open a case."
-    },
-    {
-     "title": "PHI protected, a person one step away",
-     "text": "PHI masked with zero data retention; patients can ask for a person at any time."
-    }
-   ],
-   "impact": [
-    "85% of patient interactions handled end to end",
-    "85% of provider payment inquiries need no agent",
-    "95-98% of AI drafts accepted with minor or no edits",
-    "~9,000 staff hours returned a year",
-    "~66% fewer SLA breaches"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Delivery: IG designed and built the Agentforce agents, now live in production.",
-    "label2": "Why it matters",
-    "text2": "Production AI for patient access, with the safety controls health systems require."
-   },
-   "notes": "First response at renewal peak fell from 48 hours to 6. Einstein Trust Layer masks PII and PHI with zero data retention. Flagged chats go to engineering review with the full transcript."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 3: Agentic SDLC",
-   "title": "An Agentic SDLC on Google Cloud",
-   "subtitle": "Ascension: AI agents take a Jira story to a tested change, with people approving every step",
-   "challenge": [
-    "Knowledge of the platform lived in a few people's heads",
-    "The same job built twice, with logic split across code and configuration",
-    "A queue at every hand-off, from analysis to release",
-    "Coding assistants knew the ticket, not the platform"
-   ],
-   "built": [
-    {
-     "title": "A knowledge graph of the platform",
-     "text": "Salesforce, Jira, Confluence, Git and Copado mapped in BigQuery; agents check what exists before they build."
-    },
-    {
-     "title": "An agent gateway on Cloud Run",
-     "text": "Requirement and developer agents with MCP tools, Secret Manager and Cloud Tasks; every run logged."
-    },
-    {
-     "title": "Human gates and guardrails",
-     "text": "People approve every step; no agent holds a production credential."
-    }
-   ],
-   "impact": [
-    "Changes in 2-4 days, not 1-2 weeks (measured)",
-    "75-85% of test preparation done by agents (measured)",
-    "Less duplicate work: agents reuse what exists",
-    "More delivery capacity from the same team",
-    "Every change traceable and approved"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Consulting: IG designed the agents, knowledge graph and guardrails, and proved them in a working proof of concept on Google Cloud.",
-    "label2": "Why it matters",
-    "text2": "The same pattern can run a health system's priority use cases on its own Google Cloud."
-   },
-   "notes": "The 2-4 day and 75-85% figures are measured results of agent-assisted delivery at the client. Built: the Jira to Salesforce agent proof of concept on Google Cloud (Cloud Run gateway, BigQuery knowledge graph, Firestore run log, Cloud Tasks, Secret Manager). The model is selected by configuration."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 4: PHI governance",
-   "title": "PHI Governance Built Into the Data Layer",
-   "subtitle": "Ascension: governed, masked data for AI agents on Google Cloud",
-   "challenge": [
-    "AI agents needed data without seeing raw patient records",
-    "Masking alone is not HIPAA compliance",
-    "Classifications and policies had to stay in step",
-    "Loosening any protection needed independent approval"
-   ],
-   "built": [
-    {
-     "title": "From classification to policy",
-     "text": "Data loss prevention classifies PHI, stewards review it in Collibra, and reviewed classifications drive policy."
-    },
-    {
-     "title": "Policy tagging and enforcement",
-     "text": "A data policy tagger applies masking and access policies across the data lake and serving layers."
-    },
-    {
-     "title": "A fail-closed rollout",
-     "text": "A rollout gate, bindings and validation; rejecting a classification never removes protection."
-    }
-   ],
-   "impact": [
-    "Patient data protected by default as AI scales",
-    "Agents never see raw patient records",
-    "One governed data layer for every AI use case",
-    "No protection removed without approval",
-    "Audit-ready evidence for compliance teams"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Consulting: IG built the classification-to-policy flow; tagging and policies are running in development.",
-    "label2": "Why it matters",
-    "text2": "AI use cases get PHI-safe data from day one."
-   },
-   "notes": "Status: reviewed classifications, rollout gate, bindings and validation are built; the data policy tagger and applied policies are live in development; DLP classification and Collibra steward review are upstream. Policy change review, safe de-identification, permitted use, tenant isolation and complete HIPAA controls are proposed, not built."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 5: Voice agent",
-   "title": "A Voice Agent That Acts Safely for Patients",
-   "subtitle": "Ascension: patient calls answered and acted on by AI, under the same governance",
-   "challenge": [
-    "Routine patient calls tied up staff",
-    "Every answer had to be accurate and approved",
-    "Patient actions needed verification without slowing the call",
-    "Emergencies had to reach a person at once"
-   ],
-   "built": [
-    {
-     "title": "Approved knowledge only",
-     "text": "Answers come from owned, versioned, PHI-scanned articles; no patient records in the knowledge base."
-    },
-    {
-     "title": "Verified patient actions",
-     "text": "Caller ID and date of birth verify in seconds; scoped APIs book and reschedule for this patient only."
-    },
-    {
-     "title": "Safe hand-offs",
-     "text": "Emergency words go straight to 911 or a nurse; clinical questions go to staff."
-    }
-   ],
-   "impact": [
-    "Staff freed from routine patient calls",
-    "Patients book or reschedule in one call",
-    "Accurate answers from approved content only",
-    "Emergencies reach a person immediately",
-    "Call outcomes measured, with PHI protected"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Consulting: IG designed the voice agent, caller verification and patient action engine, with test calls before go-live.",
-    "label2": "Why it matters",
-    "text2": "Patient-facing AI under the same governance as delivery and campaigns."
-   },
-   "built_label": "What we designed",
-   "impact_label": "Expected impact",
-   "notes": "Status: designed, not yet live. The voice platform is Sierra. Test calls (wrong caller, outside the window, a question no article covers) are planned before go-live."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 6: Johnson & Johnson MedTech",
-   "title": "Rebuilding a Keystone Supply-Chain Platform",
-   "subtitle": "DePuy Synthes: a supply-chain data platform rebuilt to run on its own after separation",
-   "challenge": [
-    "A keystone platform: ~1,000 users a week, 16-17 ERP systems",
-    "Core logic in manual desktop workflows, no version control",
-    "Giant tables; dashboards taking minutes to load",
-    "Must run independently of J&J by March 2027"
-   ],
-   "built": [
-    {
-     "title": "A fresh, governed data platform",
-     "text": "Clean Bronze, Silver and Gold layers on Databricks, with incremental loads and normalized models."
-    },
-    {
-     "title": "One ingestion framework",
-     "text": "A new source is a new control-table row, not new code; quality gates quarantine bad files."
-    },
-    {
-     "title": "Test at every stage",
-     "text": "Compared against legacy, then sources of truth, locking in a working product at each step."
-    }
-   ],
-   "impact": [
-    "100% of gold tables replicated",
-    "100% output match with legacy on the first product",
-    "2 of 8 milestones approved by J&J",
-    "13-person IG team fully onboarded",
-    "Go-live target: 31 March 2027"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Delivery: an IG India team rebuilding Infinity as Kinetic, across eight milestones to go-live.",
-    "label2": "Why it matters",
-    "text2": "Separations and carve-outs can stand up independent, AI-ready data platforms on a fixed date."
-   },
-   "built_label": "What we are building",
-   "impact_label": "Progress so far",
-   "notes": "Status as of 27 Nov 2026. M1 Discovery and Blueprint and M2 Foundation and Test Strategy were approved by J&J on 19 October. The legal split follows around June or July 2027, with old and new running in parallel until then."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 7: CCC",
-   "title": "[Client Outcome in One Line]",
-   "subtitle": "[Client, segment and scale]",
-   "challenge": [
-    "[Challenge one]",
-    "[Challenge two]",
-    "[Challenge three]"
-   ],
-   "built": [
-    {
-     "title": "[What we built, one]",
-     "text": "[One line]"
-    },
-    {
-     "title": "[What we built, two]",
-     "text": "[One line]"
-    },
-    {
-     "title": "[What we built, three]",
-     "text": "[One line]"
-    }
-   ],
-   "impact": [
-    "[Measured result, with source]",
-    "[Measured result]",
-    "[Business outcome]",
-    "[Business outcome]"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "[Engagement model and team]",
-    "label2": "Why it matters",
-    "text2": "[Why it matters for healthcare]"
-   },
-   "notes": "Placeholder for the CCC case study."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 8: Kenvue, quality and compliance",
-   "title": "Standardized, Audit-Ready CPV Reporting",
-   "subtitle": "Kenvue: Continued Process Verification that shows manufacturing stays in a state of control",
-   "challenge": [
-    "Manufacturing, validation and review data in different repositories",
-    "Manual consolidation before every report",
-    "Statistics and charts prepared by hand",
-    "Regulatory review and approval for every report"
-   ],
-   "built": [
-    {
-     "title": "One standard data set",
-     "text": "Batch, specification, validation and APR data from four systems, organized by batch and parameter."
-    },
-    {
-     "title": "Consistent statistics",
-     "text": "Control limits, I-charts and capability charts for critical quality attributes in Minitab."
-    },
-    {
-     "title": "Controlled approval",
-     "text": "Interim or historical trend report by batch count, reviewed and approved in Veeva."
-    }
-   ],
-   "impact": [
-    "Standardized CPV report generation",
-    "Consistent statistical analysis",
-    "Regulatory compliance",
-    "Improved process monitoring",
-    "Controlled document lifecycle in Veeva"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Delivery: IG runs CPV reporting end to end, from data collection to Quality approval in Veeva.",
-    "label2": "Why it matters",
-    "text2": "Manufacturers get consistent, audit-ready evidence that processes stay in control."
-   },
-   "notes": "Sources: CPV Tracker (formula, site and batch records), Tru Viewer (release specifications), SharePoint (process validation reports) and Veeva (Annual Product Reviews). Short-Term Interim Report under 25 batches; Historical Trend Report at 25 or more."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 9: Kenvue, manufacturing",
-   "title": "Transferring Products to New Manufacturers",
-   "subtitle": "Kenvue: technology transfer of SKUs from an outgoing to incoming external manufacturers",
-   "challenge": [
-    "SKUs moving between external manufacturers",
-    "Lines had to be ready for production trials",
-    "Every step compliant with Kenvue SOPs",
-    "Bottle, vial and blister lines, each with its own tooling"
-   ],
-   "built": [
-    {
-     "title": "Readiness and tooling",
-     "text": "SOP review, gap analysis and site readiness; tooling procured, tracked and installed at each site."
-    },
-    {
-     "title": "Line trials and validation",
-     "text": "Bottle, vial and blister production line trials; IQ/OQ for blister lines and final validation."
-    },
-    {
-     "title": "Documentation and handover",
-     "text": "Final SOPs and QA sign-off; a handover package for operations."
-    }
-   ],
-   "impact": [
-    "Every milestone signed off with deliverables",
-    "Line trials validated to Kenvue standards",
-    "Handover accepted by Kenvue operations",
-    "Weekly progress and milestone reporting",
-    "One accountable team from plan to closeout"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Delivery: a dedicated U.S. team of program and project managers, bottle and blister engineers and a technical writer.",
-    "label2": "Why it matters",
-    "text2": "Manufacturer changes run as one governed program, from planning to validated production."
-   },
-   "built_label": "What we deliver",
-   "impact_label": "Built into the plan",
-   "notes": "Signed engagement, effective December 2025, seven milestones from kickoff to closeout. The right-hand column lists the acceptance criteria in the statement of work, not measured results."
-  },
-  {
-   "type": "case",
-   "eyebrow": "Case study 10: Bayada, home health",
-   "title": "Quality Engineering Built to Scale With AI",
-   "subtitle": "Bayada: a managed, AI-enabled QA service across 8-10 concurrent workstreams",
-   "challenge": [
-    "QA demand across 8-10 concurrent workstreams",
-    "Heavy manual testing and low automation",
-    "Fixed capacity against changing release demand",
-    "Reporting spread across several vendors"
-   ],
-   "built": [
-    {
-     "title": "Core and flex team",
-     "text": "A dedicated core team for governance and continuity; flex capacity for release spikes."
-    },
-    {
-     "title": "AI-assisted testing",
-     "text": "Requirements become test cases and runnable scripts, with people validating early on."
-    },
-    {
-     "title": "AI enablement pod",
-     "text": "An architect and forward deployed engineer from IG Labs find the highest-value AI use cases."
-    }
-   ],
-   "impact": [
-    "70% of testing automated",
-    "~50% leaner team by year 3",
-    "One QA service, one source of reporting",
-    "Capacity that scales with release demand",
-    "AI-led, self-healing testing by year 3"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Proposed: a managed quality engineering service, phased over three years.",
-    "label2": "Why it matters",
-    "text2": "Testing scales with demand while cost falls as automation grows."
-   },
-   "built_label": "What we designed",
-   "impact_label": "Target outcomes",
-   "notes": "Engagement in design: figures are targets from the proposal, not results. Four phases move from AI-assisted test design to AI-led quality engineering."
-  },
-  {
-   "type": "section",
-   "title": "IG Product Innovation"
-  },
-  {
-   "type": "case",
-   "eyebrow": "IG product innovation",
-   "title": "Crelixa: Agentic Marketing Operations",
-   "subtitle": "An agentic AI platform that turns a plain-language brief into a ready-to-send campaign across existing martech",
-   "challenge": [
-    "Campaigns wait in a ticket queue",
-    "Each customer group needs its own version",
-    "Brand, consent and opt-out rules checked by hand",
-    "Data and tools spread across the existing stack"
-   ],
-   "built": [
-    {
-     "title": "From brief to campaign spec",
-     "text": "A marketer briefs in plain language; an agent turns it into a schema-checked campaign spec."
-    },
-    {
-     "title": "Audience and content",
-     "text": "Read-only audience queries on BigQuery, Databricks or any database; email and SMS per group."
-    },
-    {
-     "title": "People approve every send",
-     "text": "The journey is built in the client's marketing platform; a send summary lands for review."
-    }
-   ],
-   "impact": [
-    "Campaigns built from a brief, not a ticket queue",
-    "One version per customer group, automatically",
-    "Brand, consent and opt-out rules applied every time",
-    "Runs on the client's existing data and marketing stack",
-    "People review every send before it goes out"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "IG product in development: email and SMS work today; Meta, LinkedIn and WhatsApp are on the roadmap.",
-    "label2": "Why it matters",
-    "text2": "Patient outreach from the health system's own data, with consent checked every time."
-   },
-   "built_label": "How it works",
-   "notes": "Crelixa is an agentic AI platform for enterprise marketing operations that automates workflows from brief to live across existing martech stacks. The demo shows email and SMS built end to end. Demo figures are sample data and are not shown on this slide."
-  },
-  {
-   "type": "case",
-   "eyebrow": "IG product innovation",
-   "title": "ShieldForge: Salesforce Governance in Days",
-   "subtitle": "IG's own IP: security, access and change intelligence that runs inside the client's Salesforce org",
-   "challenge": [
-    "Security reviews took weeks of manual work",
-    "Access risk hard to see across profiles and permission sets",
-    "Audit evidence gathered in spreadsheets",
-    "Release changes caused surprises in production"
-   ],
-   "built": [
-    {
-     "title": "Security posture",
-     "text": "One health grade, with findings mapped to HIPAA, NIST 800-53, SOX, PCI and GDPR."
-    },
-    {
-     "title": "Org atlas",
-     "text": "A knowledge graph of every component, dependency and owning team, so impact is known before release."
-    },
-    {
-     "title": "Change and release",
-     "text": "Release Radar, staged least-privilege migration and read-only data queries."
-    }
-   ],
-   "impact": [
-    "Security reviews in days, not weeks",
-    "Audit-ready evidence from live org data",
-    "Access requests fixed the first time",
-    "Impact known before a release ships",
-    "Metadata only: no records, files or PHI read"
-   ],
-   "band": {
-    "label": "How we ran it",
-    "text": "Runs inside the client's Salesforce org, reading metadata only, with no external data storage.",
-    "label2": "Why it matters",
-    "text2": "Health systems prove HIPAA-aligned access control without exposing patient data."
-   },
-   "built_label": "What it does",
-   "notes": "ShieldForge is IP Insight Global owns. Commercially it opens with a Stage 1 risk assessment and continues as Stage 4 monitoring. DataForge, an AI test data platform, is the next product on the roadmap."
-  },
-  {
-   "type": "cards",
-   "eyebrow": "Trust and governance",
-   "title": "AI That Healthcare Can Trust",
-   "subtitle": "Built for regulated, PHI-sensitive environments from day one",
-   "cards": [
-    {
-     "title": "Grounded answers only",
-     "text": "AI answers come from approved systems through governed actions."
-    },
-    {
-     "title": "Rules before generation",
-     "text": "Deterministic checks route exceptions to the right team."
-    },
-    {
-     "title": "A person one step away",
-     "text": "Patients can reach a person at any time; staff approve every change."
-    },
-    {
-     "title": "PHI stays protected",
-     "text": "PII and PHI masked, with zero data retention by the model."
-    },
-    {
-     "title": "Every change traceable",
-     "text": "Request, design, code, tests and release kept as one evidence chain."
-    },
-    {
-     "title": "Security reviews in days",
-     "text": "ShieldForge maps Salesforce findings to HIPAA and NIST 800-53.",
-     "highlight": true
-    }
-   ],
-   "notes": "ShieldForge is IP we own. It runs inside the client's org, reads metadata only and never touches patient data."
-  },
-  {
-   "type": "process",
-   "eyebrow": "How we engage",
-   "title": "Four Ways to Start, One Partner Throughout",
-   "steps": [
-    {
-     "title": "Assess and Plan",
-     "text": "Health check, data and AI readiness, ShieldForge risk assessment."
-    },
-    {
-     "title": "Build and Deploy",
-     "text": "Health Cloud, Agentforce, Data and Marketing Cloud programs."
-    },
-    {
-     "title": "Improve and Modernize",
-     "text": "Unify provider and patient data; automate credentialing and consent."
-    },
-    {
-     "title": "Run and Evolve",
-     "text": "Managed services, monitoring and certified talent on demand."
-    }
-   ],
-   "notes": "Clients start wherever they are. Stage 1 is the low-risk entry point and ends in a prioritized roadmap."
-  },
-  {
-   "type": "cards",
-   "eyebrow": "Why Insight Global",
-   "title": "Why Healthcare Leaders Choose Us",
-   "cards": [
-    {
-     "title": "Healthcare depth",
-     "text": "Long relationships across health systems, home health, MedTech and consumer health."
-    },
-    {
-     "title": "A certified talent engine",
-     "text": "Thousands of healthcare consultants, onshore and offshore, convertible to your team."
-    },
-    {
-     "title": "AI in production",
-     "text": "Agentforce and delivery agents live at a major health system, PHI-safe."
-    },
-    {
-     "title": "IP we own",
-     "text": "ShieldForge turns security reviews into days and keeps governance continuous.",
-     "highlight": true
-    }
-   ],
-   "grid": true
-  },
-  {
-   "type": "closing",
-   "style": "thank-you"
-  }
- ]
+  ]
 }

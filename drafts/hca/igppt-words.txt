@@ -58,3 +58,14 @@ SKUs
 rollout
 versioned
 org
+CareLoop
+Dataverse
+Connexus
+Gainwell
+CONNIE
+CCDA
+HIE
+ADT
+Entra
+app
+apps
