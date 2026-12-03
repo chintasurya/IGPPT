@@ -157,7 +157,7 @@ def s_cards(deck, s, i):
         cards = cards[:6]
     bottom = note_band(c, s["note"]) if s.get("note") else BOTTOM
     avail = bottom - c.top
-    rows = 2 if len(cards) == 6 or (len(cards) == 4 and s.get("grid")) else 1
+    rows = 2 if len(cards) == 6 or (len(cards) in (4, 5) and s.get("grid")) else 1
     per_row = math.ceil(len(cards) / rows)
     w, xs = columns(per_row)
     if rows == 2:
@@ -185,7 +185,8 @@ def s_cards(deck, s, i):
     body_size = min(sizes) if sizes else None
     for k, card in enumerate(cards):
         numbered = card.get("number", s.get("numbers", False))
-        x, y = xs[k % per_row], c.top + (k // per_row) * (h + 0.2)
+        in_row = min(per_row, len(cards) - (k // per_row) * per_row)  # a short last row is centred
+        x, y = xs[k % per_row] + (per_row - in_row) * (w + 0.2) / 2, c.top + (k // per_row) * (h + 0.2)
         col = color_of(card, k)
         c.card(x, y, w, h, border=col if card.get("highlight") else None)
         if card.get("tag"):

@@ -23,7 +23,7 @@
    "type": "cards",
    "eyebrow": "Our presence",
    "title": "Trusted Across the Healthcare Value Chain",
-   "subtitle": "From hospital systems and home care to pharmacy, life sciences and consumer health",
+   "subtitle": "From health systems and home care to MedTech and consumer health",
    "cards": [
     {
      "tag": "Providers",
@@ -31,32 +31,28 @@
      "text": "Salesforce platform partner across four clouds, with AI agents in production."
     },
     {
-     "tag": "Home health",
-     "title": "Bayada",
-     "text": "[Scope and outcome from case study]"
-    },
-    {
-     "tag": "Pharmacy",
-     "title": "CVS Health",
-     "text": "[Scope and outcome from case study]"
-    },
-    {
      "tag": "MedTech",
      "title": "Johnson & Johnson",
      "text": "Rebuilding DePuy Synthes' supply-chain data platform for its separation."
     },
     {
-     "tag": "Consumer",
-     "title": "Kenvue",
-     "text": "[Scope and outcome from case study]"
-    },
-    {
      "tag": "[Segment]",
      "title": "CCC",
      "text": "[Scope and outcome from case study]"
+    },
+    {
+     "tag": "Consumer",
+     "title": "Kenvue",
+     "text": "Audit-ready manufacturing process validation, from six systems into one flow."
+    },
+    {
+     "tag": "Home health",
+     "title": "Bayada",
+     "text": "Designing an AI-enabled, automation-first quality engineering service."
     }
    ],
-   "notes": "The point of this slide is breadth: providers, home health, pharmacy, life sciences and consumer health. Bracketed text is filled from the case studies still to come."
+   "notes": "The point of this slide is breadth: providers, home health, pharmacy, life sciences and consumer health. Bracketed text is filled from the case studies still to come.",
+   "grid": true
   },
   {
    "type": "stats",
@@ -256,7 +252,7 @@
   },
   {
    "type": "cards",
-   "eyebrow": "Case study: [Client]",
+   "eyebrow": "Case study: CCC",
    "title": "[Client Outcome in One Line]",
    "subtitle": "[Client, segment and scale]",
    "cards": [
@@ -274,7 +270,65 @@
      "highlight": true
     }
    ],
-   "notes": "Template for the case studies to come: CVS Health, Johnson & Johnson, Kenvue, Bayada and CCC. One slide per client, same layout."
+   "notes": "Placeholder for the CCC case study, same layout as the others."
+  },
+  {
+   "type": "process",
+   "eyebrow": "Case study: Kenvue, consumer health",
+   "title": "Six Systems, One Audit-Ready Validation Flow",
+   "subtitle": "Manufacturing process validation and continued process verification, end to end",
+   "steps": [
+    {
+     "title": "Consolidate",
+     "text": "SharePoint, APR, TrackWise, Excel, lab results and batch records in one workflow."
+    },
+    {
+     "title": "Analyze",
+     "text": "Statistics in Minitab, matched to each product's batch volume."
+    },
+    {
+     "title": "Approve",
+     "text": "Reviewed and approved in Veeva, with a clear audit trail."
+    },
+    {
+     "title": "Monitor",
+     "text": "Ongoing verification across 50+ commercial bulk batches.",
+     "highlight": true
+    }
+   ],
+   "bullets": [
+    "One source of truth, with no existing system replaced",
+    "Audit-ready by design, from source data to approved record",
+    "Less manual compiling; more time for quality decisions"
+   ],
+   "notes": "Kenvue's validation data sat in six disconnected systems, so every report meant manual collection and analysis: slow, hard to scale past 50 batches, and a data-integrity risk at audit. We connected what they already used into one controlled workflow, matched the statistical method to batch volume, and published approved reports through Veeva. Two CPV tracks run for ongoing monitoring: CPV-3A from batch record data and CPV-3B, full continued process verification across 50+ bulk batches."
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Case study: Bayada, home health",
+   "title": "Quality Engineering Built to Scale With AI",
+   "subtitle": "A managed QA service: dedicated core team, flex capacity on demand, AI enablement from IG Labs",
+   "stats": [
+    {
+     "value": "8-10",
+     "label": "Concurrent workstreams, one QA service"
+    },
+    {
+     "value": "70%",
+     "label": "Target share of testing that is automated"
+    },
+    {
+     "value": "~50%",
+     "label": "Planned reduction in team size by year 3"
+    },
+    {
+     "value": "Year 3",
+     "label": "AI-led, self-healing testing",
+     "color": "green"
+    }
+   ],
+   "note": "Engagement in design: figures are targets from the proposal, not results",
+   "notes": "Bayada wants a scalable, cost-effective QA model across 8 to 10 concurrent projects, more automation, less manual effort and year-over-year ROI. Our design: a core team for governance and continuity, a flex pool for release spikes, and an AI enablement pod (technical architect and forward deployed engineer) from IG Labs. Four phases over three years move from AI-assisted test design to AI-led quality engineering. AI turns a Jira requirement into test cases and runnable scripts, with people validating early on."
   },
   {
    "type": "cards",
@@ -341,7 +395,7 @@
    "cards": [
     {
      "title": "Healthcare depth",
-     "text": "Long relationships across providers, home health, pharmacy, life sciences and consumer health."
+     "text": "Long relationships across health systems, home health, MedTech and consumer health."
     },
     {
      "title": "A certified talent engine",

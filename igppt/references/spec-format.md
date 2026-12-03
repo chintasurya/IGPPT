@@ -51,7 +51,7 @@ Up to about 7 bullets. `callout` adds a big-number card on the right.
 {"type": "cards", "title": "What We Delivered",
  "cards": [{"icon": "rocket", "title": "Short heading", "text": "One or two sentences.", "tag": "optional chip", "highlight": true}]}
 ```
-2 to 6 cards (6 makes a 2 x 3 grid; add `"grid": true` with 4 cards for 2 x 2). A card can use `value` (a big number) instead of an icon, or `bullets` instead of `text`.
+2 to 6 cards (6 makes a 2 x 3 grid; add `"grid": true` with 4 cards for 2 x 2, or with 5 cards for 3 on top and 2 centred below). A card can use `value` (a big number) instead of an icon, or `bullets` instead of `text`.
 Leave `icon` out unless it carries meaning: a card without one gets a short accent bar in its colour. `"numbers": true` on the slide (or `"number": true` on a card) shows numbered circles instead, only when the order matters. Body text uses one size across all cards on the slide.
 
 ### stats

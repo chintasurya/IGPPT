@@ -24,3 +24,11 @@ Kinetic
 snapshotted
 workflows
 metadata
+Kenvue
+TrackWise
+Minitab
+Veeva
+APR
+QE
+workflow
+enablement
