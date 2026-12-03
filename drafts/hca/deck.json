@@ -43,7 +43,7 @@
     {
      "tag": "Consumer",
      "title": "Kenvue",
-     "text": "Audit-ready manufacturing process validation, from six systems into one flow."
+     "text": "Process validation reporting and manufacturing technology transfer."
     },
     {
      "tag": "Home health",
@@ -274,34 +274,72 @@
   },
   {
    "type": "process",
-   "eyebrow": "Case study: Kenvue, consumer health",
-   "title": "Six Systems, One Audit-Ready Validation Flow",
-   "subtitle": "Manufacturing process validation and continued process verification, end to end",
+   "eyebrow": "Case study: Kenvue, quality and compliance",
+   "title": "Standardized, Audit-Ready CPV Reporting",
+   "subtitle": "Continued Process Verification that shows manufacturing stays in a state of control",
    "steps": [
     {
-     "title": "Consolidate",
-     "text": "SharePoint, APR, TrackWise, Excel, lab results and batch records in one workflow."
+     "title": "Collect",
+     "text": "Batch, specification, validation and APR data from four systems."
     },
     {
      "title": "Analyze",
-     "text": "Statistics in Minitab, matched to each product's batch volume."
+     "text": "Control limits, I-charts and capability charts for critical quality attributes."
+    },
+    {
+     "title": "Report",
+     "text": "Interim report under 25 batches; historical trend report at 25 or more."
     },
     {
      "title": "Approve",
-     "text": "Reviewed and approved in Veeva, with a clear audit trail."
-    },
-    {
-     "title": "Monitor",
-     "text": "Ongoing verification across 50+ commercial bulk batches.",
+     "text": "Technical review and Quality approval in Veeva.",
      "highlight": true
     }
    ],
    "bullets": [
-    "One source of truth, with no existing system replaced",
-    "Audit-ready by design, from source data to approved record",
-    "Less manual compiling; more time for quality decisions"
+    "Standardized reports and consistent statistics across products",
+    "Regulatory-ready, with a controlled document lifecycle in Veeva",
+    "Stronger, routine monitoring of manufacturing performance"
    ],
-   "notes": "Kenvue's validation data sat in six disconnected systems, so every report meant manual collection and analysis: slow, hard to scale past 50 batches, and a data-integrity risk at audit. We connected what they already used into one controlled workflow, matched the statistical method to batch volume, and published approved reports through Veeva. Two CPV tracks run for ongoing monitoring: CPV-3A from batch record data and CPV-3B, full continued process verification across 50+ bulk batches."
+   "notes": "Kenvue runs Continued Process Verification to show products stay in a state of control. The data sat in four places: the CPV Tracker for formula, site and batch records; Tru Viewer for release specifications; SharePoint for process validation reports; and Veeva for Annual Product Reviews. We collect and consolidate the critical quality attributes batch by batch, calculate min, max, mean, standard deviation and control limits, trend them in Minitab with I-charts and capability charts, and write the report on Kenvue's template: a Short-Term Interim Report under 25 batches, a Historical Trend Report at 25 or more. Reports go through technical review and Quality approval in Veeva."
+  },
+  {
+   "type": "process",
+   "eyebrow": "Case study: Kenvue, manufacturing",
+   "title": "Transferring Products to New Manufacturers",
+   "subtitle": "Technology transfer of SKUs from an outgoing to incoming external manufacturers, ready for production",
+   "steps": [
+    {
+     "title": "Plan",
+     "text": "Kickoff, project plan and stakeholder alignment."
+    },
+    {
+     "title": "Site readiness",
+     "text": "SOP review, gap analysis, site readiness."
+    },
+    {
+     "title": "Tooling",
+     "text": "Procure, track and install tooling at each site."
+    },
+    {
+     "title": "Line trials",
+     "text": "Bottle, vial and blister production line trials."
+    },
+    {
+     "title": "Validate",
+     "text": "IQ/OQ for blister lines and final validation."
+    },
+    {
+     "title": "Hand over",
+     "text": "Final SOPs, QA sign-off, handover to operations.",
+     "highlight": true
+    }
+   ],
+   "bullets": [
+    "Dedicated U.S. team: bottle and blister engineers, project leadership and technical writing",
+    "Signed-off milestones and validation to Kenvue standards built into the plan"
+   ],
+   "notes": "A signed engagement, effective December 2025, to move SKUs from an outgoing external manufacturer to incoming ones. Seven milestones run from kickoff and planning, through documentation and site readiness, tooling procurement and installation, bottle, vial and blister production line trials, IQ/OQ validation and QA, to handover to operations and closeout. Acceptance: every milestone signed, line trials executed and validated to Kenvue standards, and the handover package accepted by Kenvue operations. Weekly progress updates and milestone reports throughout."
   },
   {
    "type": "stats",

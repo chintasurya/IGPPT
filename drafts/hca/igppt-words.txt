@@ -32,3 +32,8 @@ APR
 QE
 workflow
 enablement
+CPV
+OQ
+SKUs
+IQ
+lifecycle
