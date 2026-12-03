@@ -26,7 +26,7 @@
    "subtitle": "From hospital systems and home care to pharmacy, life sciences and consumer health",
    "cards": [
     {
-     "tag": "Health systems",
+     "tag": "Providers",
      "title": "Ascension",
      "text": "Salesforce platform partner across four clouds, with AI agents in production."
     },
@@ -41,9 +41,9 @@
      "text": "[Scope and outcome from case study]"
     },
     {
-     "tag": "Life sciences",
+     "tag": "MedTech",
      "title": "Johnson & Johnson",
-     "text": "[Scope and outcome from case study]"
+     "text": "Rebuilding DePuy Synthes' supply-chain data platform for its separation."
     },
     {
      "tag": "Consumer",
@@ -197,6 +197,62 @@
    ],
    "note": "Source: Agentifying Ascension Ways of Working",
    "notes": "This is engineering capability, not just platform capability: AI agents already in use, joined by a knowledge graph of the org so they reuse what exists instead of building it twice."
+  },
+  {
+   "type": "comparison",
+   "eyebrow": "Case study: Johnson & Johnson MedTech",
+   "title": "Rebuilding a Keystone Supply-Chain Platform",
+   "subtitle": "DePuy Synthes separation: an independent, governed data platform live by March 2027",
+   "left": {
+    "tag": "Today",
+    "heading": "Manual, slow and costly",
+    "points": [
+     "Manual desktop workflows, no version control",
+     "Giant tables; dashboards take minutes",
+     "Full-table reloads drive compute cost",
+     "Tightly coupled to J&J infrastructure"
+    ]
+   },
+   "right": {
+    "tag": "Kinetic",
+    "heading": "Automated, fast and governed",
+    "points": [
+     "Automated, version-controlled pipelines",
+     "Normalized models; dashboards in seconds",
+     "Incremental loads cut compute cost",
+     "Governed, AI-ready data sharing"
+    ],
+    "highlight": true
+   },
+   "note": "~1,000 users a week \u00b7 16-17 ERP systems snapshotted daily \u00b7 ~500 flat-file sources",
+   "notes": "Infinity is the supply-chain data platform DePuy Synthes depends on, from the shop floor to the supply chain President. The separation means it must run independently by 31 March 2027, with a parallel run to the legal split around June or July 2027. A straight copy was not viable, so we are rebuilding it as Kinetic."
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Case study: Johnson & Johnson MedTech",
+   "title": "Early Milestones Delivered and Approved",
+   "subtitle": "One metadata-driven ingestion framework: a new source is a new table row, not new code",
+   "stats": [
+    {
+     "value": "100%",
+     "label": "Gold tables replicated in the new platform"
+    },
+    {
+     "value": "100%",
+     "label": "Output match with legacy, first product",
+     "color": "green"
+    },
+    {
+     "value": "2 of 8",
+     "label": "Milestones approved by J&J"
+    },
+    {
+     "value": "13",
+     "label": "Insight Global team, fully onboarded"
+    }
+   ],
+   "note": "Status as of 27 Nov 2026 \u00b7 Go-live target 31 Mar 2027",
+   "notes": "Discovery and Blueprint, and Foundation and Test Strategy, were approved by J&J on 19 October. The Common Ingestion Framework replaces hand-run, file-by-file processing: quality gates quarantine bad files, and every row is traced to its source file and load time. We test at every stage, comparing against legacy and then against sources of truth, so each step locks in a working product."
   },
   {
    "type": "cards",

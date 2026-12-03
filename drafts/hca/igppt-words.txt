@@ -17,3 +17,10 @@ QA
 UI
 CRM
 agentic
+DePuy
+Synthes
+Databricks
+Kinetic
+snapshotted
+workflows
+metadata
