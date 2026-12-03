@@ -1,0 +1,311 @@
+{
+ "theme": "dark",
+ "background": "black",
+ "slides": [
+  {
+   "type": "title",
+   "title": "Healthcare Capabilities",
+   "subtitle": "Talent, technology and AI across the healthcare value chain",
+   "date": "December 2026",
+   "notes": "Executive capabilities briefing. Three messages: we are already inside leading healthcare organizations across the value chain; we deliver at enterprise scale; we run AI in production in regulated, PHI-sensitive settings."
+  },
+  {
+   "type": "agenda",
+   "items": [
+    "Where we work in healthcare",
+    "What we deliver",
+    "Proof from the field",
+    "AI that healthcare can trust",
+    "How we engage"
+   ]
+  },
+  {
+   "type": "cards",
+   "eyebrow": "Our presence",
+   "title": "Trusted Across the Healthcare Value Chain",
+   "subtitle": "From hospital systems and home care to pharmacy, life sciences and consumer health",
+   "cards": [
+    {
+     "tag": "Health systems",
+     "title": "Ascension",
+     "text": "Salesforce platform partner across four clouds, with AI agents in production."
+    },
+    {
+     "tag": "Home health",
+     "title": "Bayada",
+     "text": "[Scope and outcome from case study]"
+    },
+    {
+     "tag": "Pharmacy",
+     "title": "CVS Health",
+     "text": "[Scope and outcome from case study]"
+    },
+    {
+     "tag": "Life sciences",
+     "title": "Johnson & Johnson",
+     "text": "[Scope and outcome from case study]"
+    },
+    {
+     "tag": "Consumer",
+     "title": "Kenvue",
+     "text": "[Scope and outcome from case study]"
+    },
+    {
+     "tag": "[Segment]",
+     "title": "CCC",
+     "text": "[Scope and outcome from case study]"
+    }
+   ],
+   "notes": "The point of this slide is breadth: providers, home health, pharmacy, life sciences and consumer health. Bracketed text is filled from the case studies still to come."
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Scale",
+   "title": "A Healthcare Bench Few Partners Can Match",
+   "stats": [
+    {
+     "value": "425+",
+     "label": "Active healthcare technology programs"
+    },
+    {
+     "value": "7,000+",
+     "label": "Healthcare project consultants"
+    },
+    {
+     "value": "1,000+",
+     "label": "Certified Salesforce consultants"
+    },
+    {
+     "value": "500+",
+     "label": "Customers supported with Salesforce expertise"
+    }
+   ],
+   "note": "Source: Insight Global internal figures, November 2026",
+   "notes": "Top two numbers are the wider IG healthcare bench; the bottom two are the Salesforce practice it draws on. Every consultant is convertible to the client's own team."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "What we deliver",
+   "title": "Talent, Consulting and AI in One Partner",
+   "subtitle": "Six capabilities, delivered onshore or offshore, with AI from IG Labs across all of them",
+   "cards": [
+    {
+     "title": "Cloud",
+     "text": "Modernize and run healthcare platforms securely at scale."
+    },
+    {
+     "title": "Data and AI",
+     "text": "Governed patient, provider and product data, ready for AI."
+    },
+    {
+     "title": "Salesforce CRM",
+     "text": "Health Cloud, Data Cloud, Marketing Cloud and Agentforce."
+    },
+    {
+     "title": "Applications",
+     "text": "Build and modernize the systems clinicians and staff rely on."
+    },
+    {
+     "title": "Customer Experience",
+     "text": "Patient, member and consumer journeys that convert and comply."
+    },
+    {
+     "title": "Applied Engineering",
+     "text": "AI agents that shorten delivery, with people approving each step."
+    }
+   ],
+   "note": "Delivery models: staffing, custom solutions and managed services"
+  },
+  {
+   "type": "section",
+   "title": "Proof from the Field"
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Case study: Ascension, Agentforce",
+   "title": "AI Resolves 85% of Patient Interactions",
+   "subtitle": "Patient and provider support for a 15+ state health system, live in production and PHI-safe",
+   "stats": [
+    {
+     "value": "85%",
+     "label": "Patient interactions handled end to end by AI",
+     "color": "green"
+    },
+    {
+     "value": "95-98%",
+     "label": "AI drafts accepted with minor or no edits"
+    },
+    {
+     "value": "~9,000",
+     "label": "Staff hours returned each year"
+    },
+    {
+     "value": "~66%",
+     "label": "Fewer SLA breaches"
+    }
+   ],
+   "note": "First response at renewal peak cut from 48 hours to 6 hours",
+   "notes": "Challenge: high volumes of appointment, payment, credentialing and licensing inquiries, long waits, little after-hours cover, and a hard requirement for PHI-safe AI. 85% of provider payment inquiries are also resolved with no human agent."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "Case study: Ascension",
+   "title": "One Health System, Four Salesforce Clouds",
+   "subtitle": "Land on one cloud, expand across the platform, then add AI",
+   "cards": [
+    {
+     "value": "No code",
+     "title": "Health Cloud",
+     "text": "One trusted provider network view; new markets launch by configuration."
+    },
+    {
+     "value": "50-60%",
+     "title": "Data and Marketing Cloud",
+     "text": "Faster patient campaign launch, with 100% consent and preference compliance."
+    },
+    {
+     "value": "85%",
+     "title": "Agentforce",
+     "text": "Patient interactions resolved by AI across voice and chat, with human handoff.",
+     "highlight": true
+    }
+   ],
+   "notes": "All three outcomes are the same client. We did not win one project; we became the Salesforce partner across the platform. This is the account model we repeat."
+  },
+  {
+   "type": "stats",
+   "eyebrow": "Case study: Ascension, agentic delivery",
+   "title": "AI Agents Shorten Healthcare Delivery",
+   "subtitle": "Agents now work across build, review and test, with people approving every step",
+   "stats": [
+    {
+     "value": "2-4 days",
+     "label": "Health Cloud implementation, down from 1-2 weeks"
+    },
+    {
+     "value": "~80%",
+     "label": "Faster Marketing Cloud delivery, 90 to 15-20 days"
+    },
+    {
+     "value": "75-85%",
+     "label": "Of initial test-case preparation done by agents"
+    },
+    {
+     "value": "15",
+     "label": "Delivery agents built across UI, backend and QA"
+    }
+   ],
+   "note": "Source: Agentifying Ascension Ways of Working",
+   "notes": "This is engineering capability, not just platform capability: AI agents already in use, joined by a knowledge graph of the org so they reuse what exists instead of building it twice."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "Case study: [Client]",
+   "title": "[Client Outcome in One Line]",
+   "subtitle": "[Client, segment and scale]",
+   "cards": [
+    {
+     "title": "The challenge",
+     "text": "[What the client needed to solve]"
+    },
+    {
+     "title": "What we did",
+     "text": "[Our role, platform and team]"
+    },
+    {
+     "title": "The outcome",
+     "text": "[Measured result, with source]",
+     "highlight": true
+    }
+   ],
+   "notes": "Template for the case studies to come: CVS Health, Johnson & Johnson, Kenvue, Bayada and CCC. One slide per client, same layout."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "Trust and governance",
+   "title": "AI That Healthcare Can Trust",
+   "subtitle": "Built for regulated, PHI-sensitive environments from day one",
+   "cards": [
+    {
+     "title": "Grounded answers only",
+     "text": "AI answers come from approved systems through governed actions."
+    },
+    {
+     "title": "Rules before generation",
+     "text": "Deterministic checks route exceptions to the right team."
+    },
+    {
+     "title": "A person one step away",
+     "text": "Patients can reach a person at any time; staff approve every change."
+    },
+    {
+     "title": "PHI stays protected",
+     "text": "PII and PHI masked, with zero data retention by the model."
+    },
+    {
+     "title": "Every change traceable",
+     "text": "Request, design, code, tests and release kept as one evidence chain."
+    },
+    {
+     "title": "Security reviews in days",
+     "text": "ShieldForge maps Salesforce findings to HIPAA and NIST 800-53.",
+     "highlight": true
+    }
+   ],
+   "notes": "ShieldForge is IP we own. It runs inside the client's org, reads metadata only and never touches patient data."
+  },
+  {
+   "type": "process",
+   "eyebrow": "How we engage",
+   "title": "Four Ways to Start, One Partner Throughout",
+   "steps": [
+    {
+     "title": "Assess and Plan",
+     "text": "Health check, data and AI readiness, ShieldForge risk assessment."
+    },
+    {
+     "title": "Build and Deploy",
+     "text": "Health Cloud, Agentforce, Data and Marketing Cloud programs."
+    },
+    {
+     "title": "Improve and Modernize",
+     "text": "Unify provider and patient data; automate credentialing and consent."
+    },
+    {
+     "title": "Run and Evolve",
+     "text": "Managed services, monitoring and certified talent on demand."
+    }
+   ],
+   "notes": "Clients start wherever they are. Stage 1 is the low-risk entry point and ends in a prioritized roadmap."
+  },
+  {
+   "type": "cards",
+   "eyebrow": "Why Insight Global",
+   "title": "Why Healthcare Leaders Choose Us",
+   "cards": [
+    {
+     "title": "Healthcare depth",
+     "text": "Long relationships across providers, home health, pharmacy, life sciences and consumer health."
+    },
+    {
+     "title": "A certified talent engine",
+     "text": "Thousands of healthcare consultants, onshore and offshore, convertible to your team."
+    },
+    {
+     "title": "AI in production",
+     "text": "Agentforce and delivery agents live at a major health system, PHI-safe."
+    },
+    {
+     "title": "IP we own",
+     "text": "ShieldForge turns security reviews into days and keeps governance continuous.",
+     "highlight": true
+    }
+   ],
+   "grid": true
+  },
+  {
+   "type": "closing",
+   "style": "thank-you"
+  }
+ ]
+}
