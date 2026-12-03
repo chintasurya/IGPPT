@@ -97,6 +97,17 @@ Chart `type`: `column`, `bar` (horizontal), `stacked-column`, `line`, `pie`, `do
 ### team
 `{"type": "team", "title": "Who to Contact", "members": [{"name": "Alex Morgan", "role": "Delivery Lead", "text": "optional"}]}` (up to 8; initials in coloured circles)
 
+### case
+```json
+{"type": "case", "eyebrow": "Case study 1: Agentic SDLC", "title": "An Agentic SDLC on Google Cloud",
+ "subtitle": "Client: what was done, in one line",
+ "challenge": ["Three or four short points"],
+ "built": [{"title": "Short heading", "text": "One or two sentences."}],
+ "impact": ["Four to six outcomes, with (measured) where they are"],
+ "band": {"label": "How we ran it", "text": "...", "label2": "Why it matters", "text2": "..."}}
+```
+A one-slide case study: the challenge, what we built (up to 4 cards) and the business impact (up to 6 checked lines) in three columns, over a band. Rename columns with `challenge_label`, `built_label` (for example "What we designed") and `impact_label` (for example "Expected impact" or "Target outcomes" when results are not measured yet).
+
 ### closing
 `{"type": "closing", "style": "thank-you"}` (`style`: `thank-you`, `tagline`, `tagline-texture`, `logo`)
 

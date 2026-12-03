@@ -19,8 +19,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ig_kit import (ACCENTS, BOTTOM, DARK, LEFT, NAVY, RIGHT, WIDTH,  # noqa: E402
-                    Deck, columns, fit_size, icon_names, text_height)
+from ig_kit import (ACCENTS, BOTTOM, CYAN, DARK, GREEN, LEFT, MAGENTA, NAVY, RIGHT, WIDTH,  # noqa: E402
+                    Deck, columns, fit_size, icon_names, one_line_size, text_height)
 
 WARNINGS = []      # (slide, message, fatal): fatal means content was lost, so the deck must not be delivered
 
@@ -368,10 +368,78 @@ def s_team(deck, s, i):
             c.text(x + 0.25, y + 1.12, w - 0.5, h - 1.25, p["text"], fit=(14, 9), color=c.t.muted)
 
 
+def s_case(deck, s, i):
+    """Case study on one slide: the challenge, what we built and the business impact in three columns,
+    over a band with how we ran it and why it matters to the audience."""
+    c = content(deck, s, i)
+    t = c.t
+    top = c.top
+    band = s.get("band")
+    band_y = BOTTOM - 0.92 if band else BOTTOM
+    end = band_y - 0.16 if band else BOTTOM
+    gap = 0.22
+    widths = [3.15, 4.95, WIDTH - 3.15 - 4.95 - 2 * gap]
+    xs = [LEFT, LEFT + widths[0] + gap, LEFT + widths[0] + widths[1] + 2 * gap]
+    y0 = top + 0.4
+    # the challenge
+    c.label(xs[0], top, widths[0], s.get("challenge_label", "The challenge"), color=MAGENTA)
+    c.bullets(xs[0], y0, widths[0], end - y0, s.get("challenge", []), fit=(14, 10), gap=8)
+    # what we built
+    built = s.get("built", [])[:4]
+    if len(s.get("built", [])) > 4:
+        warn(i, f"case shows at most 4 'built' cards; {len(s['built']) - 4} were dropped", fatal=True)
+    c.label(xs[1], top, widths[1], s.get("built_label", "What we built"), color=CYAN)
+    if built:
+        bg = 0.16
+        bh = (end - y0 - bg * (len(built) - 1)) / len(built)
+        body_w = widths[1] - 0.65
+        sizes = [fit_size(b.get("text", ""), body_w, bh - 0.62, 12, 9.5) for b in built if b.get("text")]
+        body_size = min(sizes) if sizes else 11
+        for k, b in enumerate(built):
+            y = y0 + k * (bh + bg)
+            col = color_of(b, k)
+            c.card(xs[1], y, widths[1], bh, border=col if b.get("highlight") else None)
+            c.rect(xs[1] + 0.22, y + 0.2, 0.06, max(0.2, bh - 0.4), fill=col)
+            c.text(xs[1] + 0.45, y + 0.12, body_w, 0.38, b.get("title", ""),
+                   size=one_line_size(b.get("title", ""), body_w, 15, 11, bold=True), bold=True)
+            if b.get("text"):
+                c.text(xs[1] + 0.45, y + 0.5, body_w, bh - 0.62, b["text"], size=body_size, color=t.muted)
+    # business impact
+    impact = s.get("impact", [])[:6]
+    if len(s.get("impact", [])) > 6:
+        warn(i, f"case shows at most 6 impact lines; {len(s['impact']) - 6} were dropped", fatal=True)
+    c.label(xs[2], top, widths[2], s.get("impact_label", "Business impact"), color=GREEN)
+    if impact:
+        mh = (end - y0) / len(impact)
+        tw = widths[2] - 0.6
+        sizes = [fit_size(m, tw, mh - 0.18, 12, 9.5) for m in impact]
+        isize = min(sizes)
+        for k, m in enumerate(impact):
+            y = y0 + k * mh
+            c.card(xs[2], y, widths[2], mh - 0.1, fill=t.chip_fill, border=t.line)
+            c.text(xs[2] + 0.14, y, 0.3, mh - 0.1, "\u2713", size=13, bold=True, color=t.accent(GREEN), valign="middle")
+            c.text(xs[2] + 0.46, y + 0.04, tw, mh - 0.18, m, size=isize, valign="middle")
+    # how we ran it / why it matters
+    if band:
+        bh = BOTTOM - band_y
+        c.card(LEFT, band_y, WIDTH, bh, border=GREEN, border_width=1.25)
+        two = bool(band.get("label2") or band.get("text2"))
+        half = (WIDTH - 0.5) / 2 if two else WIDTH - 0.5
+        parts = [(band.get("label", "How we ran it"), band.get("text", ""), GREEN)]
+        if two:
+            parts.append((band.get("label2", ""), band.get("text2", ""), CYAN))
+            c.line(LEFT + 0.25 + half, band_y + 0.18, LEFT + 0.25 + half, BOTTOM - 0.18, color=t.line)
+        for k, (lab, txt, col) in enumerate(parts):
+            x = LEFT + 0.25 + k * (half + 0.25)
+            w = half - (0.25 if two else 0)
+            c.label(x, band_y + 0.1, w, lab, color=col)
+            c.text(x, band_y + 0.36, w, bh - 0.44, txt, size=fit_size(txt, w, bh - 0.44, 12.5, 10))
+
+
 TYPES = {"title": s_title, "agenda": s_agenda, "section": s_section, "statement": s_statement, "quote": s_statement,
          "closing": s_closing, "bullets": s_bullets, "cards": s_cards, "stats": s_stats, "process": s_process,
          "timeline": s_timeline, "table": s_table, "chart": s_chart, "comparison": s_comparison, "image": s_image,
-         "team": s_team}
+         "team": s_team, "case": s_case}
 
 
 def build(spec, out, base=Path("."), theme=None):
